@@ -1,0 +1,33 @@
+physics:
+  M: 2.0
+  Pr: 6.2
+  k1: 0.2
+  k2: 0.2
+  K: 10.0
+  Sc: 5.0
+  A_star: 0.2
+  B_star: 0.2
+  lambda_1: 0.2
+  Ec: 0.1
+
+domain:
+  chi_max: 6.0
+  n_colloc: 250
+  cluster_power: 2.0
+
+network:
+  layers: [1, 64, 64, 64, 64, 3]
+  seed: 42
+
+training:
+  adam_epochs: 4000
+  adam_lr: 0.001
+  scheduler_step: 1500
+  scheduler_gamma: 0.5
+  lbfgs_steps: 800
+  bc_weight: 20.0
+  phi_weight: 5.0
+
+sweep:
+  param: "k2"
+  values: [0.1, 0.15, 0.2, 0.25]
