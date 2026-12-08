@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+title: "curved-mhd-pinn: Physics-Informed Neural Network Framework for MHD Flow over a Curved Stretching Sheet"
+authors:
+  - family-names: "Sharma"
+    given-names: "Abhishek"
+version: "0.1.0"
+date-released: "2026-12-08"
+license: "MIT"
